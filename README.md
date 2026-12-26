@@ -4,7 +4,7 @@ Desarrollador Python en formación, con enfoque en **backend y cloud (AWS y Azur
 
 ## Qué estoy construyendo
 
-- **[Gestión de Estudiantes API](https://github.com/Smaks25/gestion-estudiantes-api):** API REST con FastAPI, pruebas con Pytest, Docker y pipeline de CI en AWS CodeBuild.
+- **[API de Gestión de Pedidos](https://github.com/Smaks25/pedidos-api):** API REST con FastAPI y SQLAlchemy para crear pedidos y controlar sus estados, con pruebas en Pytest, Docker, CI con GitHub Actions y configuración para AWS CodeBuild.
 - **[Gestor de tareas](https://github.com/Smaks25/Gestor-de-Tareas):** aplicación full stack tipo Microsoft To Do, con React y Node.js, desplegada en Vercel y Render. [Demo](https://gestor-de-tareas-navy.vercel.app/).
 - **Automatización serverless en Azure:** flujo que procesa facturas XML recibidas por correo usando Logic Apps, Azure Functions y Service Bus. *(Documentación próximamente.)*
 
